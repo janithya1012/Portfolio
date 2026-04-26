@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Responsive design for mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blog - Portfolio</title>
+
+    <!-- External CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- Header section -->
+<div id="header" style="height: 15vh;">
+    <div class="container">
+        <nav>
+
+            <!-- Logo -->
+            <img src="images/logo.png" class="logo">
+
+            <!-- Navigation menu -->
+            <ul id="sidemenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+                <!-- Close menu icon (mobile view) -->
+                <i class="fas fa-times" onclick="closemenu()"></i>
+            </ul>
+
+            <!-- Open menu icon (mobile view) -->
+            <i class="fas fa-bars" onclick="openmenu()"></i>
+
+        </nav>
+    </div>
+</div>
+
+<!-- Blog section -->
+<div id="about">
+    <div class="container">
+
+        <!-- Page title -->
+        <h1 class="sub-title">My Blog</h1>
+
+        <!-- Blog card -->
+        <div class="row" style="background:#1a1a1a; border-radius:10px; padding:40px; align-items:center; gap:40px;">
+
+            <!-- Blog image -->
+            <div>
+                <img src="images/blog-icon.png" class="blog-icon">
+            </div>
+
+            <!-- Blog content -->
+            <div>
+
+                <!-- Blog title -->
+                <h2 style="font-size:22px; color:#fff; margin-bottom:12px; line-height:1.4;">
+                    Why Your Music Files Sound Different — And What's Actually Going On Behind the Scenes
+                </h2>
+
+                <!-- Blog meta info -->
+                <p style="font-size:13px; color:#ababab; margin-bottom:24px;">
+                    Published on Medium &nbsp;·&nbsp; IN1601 — Multimedia Technologies and Web Design
+                </p>
+
+                <!-- Read article button -->
+                <a href="https://medium.com/@janithyaliy9/why-your-music-files-sound-different-and-whats-actually-going-on-behind-the-scenes-0f24bc7ef082"
+                   target="_blank" rel="noopener noreferrer"
+                   class="btn btn2">
+
+                   Read Article &nbsp;
+                   <i class="fas fa-external-link-alt"></i>
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- JavaScript for mobile menu -->
+<script>
+
+    // Get side menu element
+    var sidemeu = document.getElementById("sidemenu");
+
+    // Open mobile menu
+    function openmenu() {
+        sidemeu.style.right = "0";
+    }
+
+    // Close mobile menu
+    function closemenu() {
+        sidemeu.style.right = "-200px";
+    }
+
+</script>
+
+</body>
+</html>

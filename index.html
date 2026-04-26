@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Responsive design for mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Personal Portfolio</title>
+
+    <!-- External CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- Header section -->
+<div id="header">
+    <div class="container">
+        <nav>
+            <!-- Logo -->
+            <img src="images/logo.png" class="logo">
+
+            <!-- Navigation menu -->
+            <ul id="sidemenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+                <!-- Close menu icon (mobile view) -->
+                <i class="fas fa-times" onclick="closemenu()"></i>
+            </ul>
+
+            <!-- Open menu icon (mobile view) -->
+            <i class="fas fa-bars" onclick="openmenu()"></i>
+        </nav>
+
+        <!-- Header text section -->
+        <div class="header-text">
+            <p>Information Technology & Management</p>
+            <h1>Hi, I'm <span>Janithya</span><br>Liyanagama</h1>
+        </div>
+    </div>
+</div>
+
+<!-- About section -->
+<div id="about">
+    <div class="container">
+        <div class="row">
+
+            <!-- Profile image -->
+            <div class="about-col-1">
+                <img src="images/user.png">
+            </div>
+
+            <!-- About text content -->
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+
+                <p>
+                    I'm a first-year undergraduate at the University of Moratuwa,
+                    Faculty of Information Technology, following the BSc Information Technology and Management degree.
+                    I am interested in learning new concepts and gaining practical experience through projects.
+                    I enjoy working on ideas and improving my knowledge step by step.
+                </p>
+
+                <!-- Tab titles -->
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                    <p class="tab-links" onclick="opentab('education')">Education</p>
+                    <p class="tab-links" onclick="opentab('activities')">Activities</p>
+                </div>
+
+                <!-- Skills tab content -->
+                <div class="tab-contents active-tab" id="skills">
+                    <ul>
+                        <li><span>HTML & CSS</span><br>Frontend Web Development</li>
+                        <li><span>JavaScript</span><br>Interactive Web Features</li>
+                        <li><span>Python</span><br>Basic knowledge in programming and problem solving using Python.</li>
+                        <li><span>PHP</span><br>Basic knowledge in building websites and handling forms.</li>
+                    </ul>
+                </div>
+
+                <!-- Education tab content -->
+                <div class="tab-contents" id="education">
+                    <ul>
+                        <li><span>2026 - Present</span><br>BSc. Information Technology & Management — University of Moratuwa</li>
+                        <li><span>2022 - 2024</span><br>G.C.E. Advanced Level (A/L) — Lyceum International School Panadura</li>
+                        <li><span>2021 - 2022</span><br>G.C.E. Ordinary Level (O/L) — Lyceum International School Panadura</li>
+                    </ul>
+                </div>
+
+                <!-- Activities tab content -->
+                <div class="tab-contents" id="activities">
+                    <ul>
+                        <li><span>Debating</span><br>Exposure to public speaking and debating activities</li>
+                        <li><span>Drama & Theatre</span><br>Participated in school/university stage performances</li>
+                        <li><span>Leadership</span><br>Served as school aprefect with assigned responsibilities</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript for tabs and menu -->
+<script>
+
+    // Get all tab links and tab contents
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    // Function to switch tabs
+    function opentab(tabname) {
+        for (tablink of tablinks) {
+            tablink.classList.remove("active-link");
+        }
+
+        for (tabcontent of tabcontents) {
+            tabcontent.classList.remove("active-tab");
+        }
+
+        // Activate selected tab
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+
+    // Mobile menu toggle
+    var sidemeu = document.getElementById("sidemenu");
+
+    function openmenu() {
+        sidemeu.style.right = "0";
+    }
+
+    function closemenu() {
+        sidemeu.style.right = "-200px";
+    }
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,339 @@
+/* Reset default browser spacing and set global font */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+/* Smooth scrolling for anchor links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Basic page styling */
+body {
+    background: #080808;
+    color: #fff;
+}
+
+/* Header section (full screen hero section) */
+#header {
+    width: 100%;
+    height: 100vh;
+    background-image: url(images/background.png);
+    background-position: center;
+}
+
+/* Main container for layout spacing */
+.container {
+    padding: 10px 10%;
+}
+
+/* Navigation bar layout */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* Logo size */
+.logo {
+    width: 140px;
+}
+
+/* Blog image icon size */
+.blog-icon {
+    height: 110px;
+    width: 180px;
+}
+
+/* Navigation menu items */
+nav ul li {
+    display: inline-block;
+    list-style: none;
+    margin: 10px 20px;
+}
+
+/* Navigation links styling */
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    position: relative;
+}
+
+/* Header text section */
+.header-text {
+    margin-top: 20%;
+    font-size: 30px;
+}
+
+.header-text h1 {
+    font-size: 60px;
+    margin-top: 20px;
+}
+
+.header-text h1 span {
+    color: #ff004f;
+}
+
+/* -------- ABOUT SECTION -------- */
+#about {
+    padding: 80px 0;
+    color: #ababab;
+}
+
+/* Flex layout for about section */
+.row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* Left column in about section */
+.about-col-1 {
+    flex-basis: 35%;
+}
+
+/* Profile image styling */
+.about-col-1 img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* Right column in about section */
+.about-col-2 {
+    flex-basis: 60%;
+}
+
+/* Section title */
+.sub-title {
+    font-size: 60px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+/* Tab buttons container */
+.tab-titles {
+    display: flex;
+    margin: 20px 0 40px;
+}
+
+/* Individual tab links */
+.tab-links {
+    margin-right: 50px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    position: relative;
+}
+
+/* Underline effect for tabs */
+.tab-links::after {
+    content: '';
+    width: 0;
+    height: 3px;
+    background: #ff004f;
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+}
+
+/* Active tab underline */
+.tab-links.active-link::after {
+    width: 50%;
+}
+
+/* List items inside tabs */
+.tab-contents ul li {
+    list-style: none;
+    margin: 10px 0;
+}
+
+/* Highlighted text inside tabs */
+.tab-contents ul li span {
+    color: #b54769;
+    font-size: 14px;
+}
+
+/* Hide all tab content by default */
+.tab-contents {
+    display: none;
+}
+
+/* Show active tab content */
+.tab-contents.active-tab {
+    display: block;
+}
+
+/* -------- CONTACT SECTION -------- */
+#contact {
+    padding: 80px 0;
+    color: #ababab;
+}
+
+/* Left side contact info */
+.contact-left {
+    flex-basis: 35%;
+}
+
+/* Right side contact form */
+.contact-right {
+    flex-basis: 60%;
+}
+
+/* Contact text spacing */
+.contact-left p {
+    margin-top: 30px;
+}
+
+/* Contact icons styling */
+.contact-left p i {
+    color: #ff004f;
+    margin-right: 15px;
+    font-size: 25px;
+}
+
+/* Social media icons container */
+.social-icons {
+    margin-top: 30px;
+}
+
+/* Social media icons styling */
+.social-icons a {
+    text-decoration: none;
+    font-size: 30px;
+    margin-right: 15px;
+    color: #ababab;
+    display: inline-block;
+    transition: transform 0.5s;
+}
+
+/* Social icon hover effect */
+.social-icons a:hover {
+    color: #ff004f;
+    transform: translateY(-5px);
+}
+
+/* Button styling */
+.btn.btn2 {
+    display: inline-block;
+    background: #ff004f;
+    color: #fff;
+    text-decoration: none;
+    padding: 14px 40px;
+    border-radius: 6px;
+    font-size: 16px;
+    margin-top: 20px;
+    transition: background 0.3s;
+}
+
+/* Contact form width */
+.contact-right form {
+    width: 100%;
+}
+
+/* Input and textarea styling */
+form input, form textarea {
+    width: 100%;
+    border: 0;
+    outline: none;
+    background: #262626;
+    padding: 15px;
+    margin: 15px 0;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 6px;
+}
+
+/* Submit button styling */
+form .btn2 {
+    padding: 14px 60px;
+    font-size: 18px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+/* -------- MOBILE RESPONSIVE DESIGN -------- */
+nav .fas {
+    display: none;
+}
+
+/* Styles for small screens */
+@media only screen and (max-width: 600px) {
+
+    /* Header text adjustment */
+    .header-text {
+        margin-top: 100%;
+        font-size: 16px;
+    }
+
+    .header-text h1 {
+        font-size: 30px;
+    }
+
+    /* Show menu icons */
+    nav .fas {
+        display: block;
+        font-size: 25px;
+    }
+
+    /* Mobile side menu */
+    nav ul {
+        background: #ff004f;
+        position: fixed;
+        top: 0;
+        right: -200px;
+        width: 200px;
+        height: 100vh;
+        padding-top: 50px;
+        z-index: 2;
+        transition: right 0.5s;
+    }
+
+    /* Mobile menu items */
+    nav ul li {
+        display: block;
+        margin: 25px;
+    }
+
+    /* Close icon in mobile menu */
+    nav ul .fas {
+        position: absolute;
+        top: 25px;
+        left: 25px;
+        cursor: pointer;
+    }
+
+    /* Smaller section titles */
+    .sub-title {
+        font-size: 40px;
+    }
+
+    /* Stack about section vertically */
+    .about-col-1, .about-col-2 {
+        flex-basis: 100%;
+    }
+
+    .about-col-1 {
+        margin-bottom: 30px;
+    }
+
+    .about-col-2 {
+        font-size: 14px;
+    }
+
+    /* Smaller tab links */
+    .tab-links {
+        font-size: 16px;
+        margin-right: 20px;
+    }
+
+    /* Stack contact section */
+    .contact-left, .contact-right {
+        flex-basis: 100%;
+    }
+}
